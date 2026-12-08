@@ -38,7 +38,7 @@ Local-market/
 ├── index.html                 # Home page
 ├── pages/                     # Website pages
 │   ├── auth/                  # Login and registration pages
-│   └── *.html                 # Listings, search, profile, and form pages
+│   └── *.html                 # About, contact, listings, search, profile, and form pages
 ├── assets/                    # Images and other media
 ├── css/                       # Stylesheets
 ├── js/                        # JavaScript files
@@ -55,6 +55,9 @@ Local-market/
 ## Main Pages
 
 - **Home:** Introduces LocalMarket and links to the main features.
+- **About Us:** Explains LocalMarket's purpose and how the marketplace works.
+- **Contact Us:** Explains available listing information and current support
+  contact limitations.
 - **Browse Listings:** Shows available products and services.
 - **Search:** Helps users find listings by keyword and category.
 - **Listing Details:** Shows information about one listing.
