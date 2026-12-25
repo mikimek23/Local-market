@@ -1,52 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Learn how LocalMarket connects customers with local sellers."
-    />
-    <title>About Us - LocalMarket</title>
-  </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how LocalMarket connects customers with local sellers.">
+    <title>About Us | LocalMarket</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/topography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
 
-  <body>
+<body class="page">
     <header>
-      <a class="brand" href="../index.html">LocalMarket</a>
-      <nav aria-label="Main navigation">
-        <a href="../index.html">Home</a>
-        <a href="about-us.html" aria-current="page">About Us</a>
-        <a href="contact-us.html">Contact Us</a>
-      </nav>
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="browse.html">Browse Listings</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="search.html">Search</a>
+            <a href="about-us.html" aria-current="page">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="auth/login.html">Login</a>
+            <a href="auth/registration.html">Register</a>
+        </nav>
     </header>
 
     <main>
-      <section aria-labelledby="about-heading">
-        <h1 id="about-heading">About LocalMarket</h1>
-        <p>
-          LocalMarket helps people discover products and services offered by
-          sellers in their community. We make it easier to browse local
-          listings, compare details, and connect buyers with small businesses.
-        </p>
-      </section>
+        <section class="about-intro" aria-labelledby="about-heading">
+            <div class="intro-copy">
+                <h1 id="about-heading">A marketplace that feels like your neighbourhood.</h1>
+                <p class="lead">
+                    LocalMarket helps people discover products and services offered by sellers in their community.
+                    We make it easier to browse local listings, compare details, and connect buyers with small
+                    businesses.
+                </p>
+                <div class="intro-actions">
+                    <a class="button button-primary" href="browse.html">Explore local listings</a>
+                    <a class="button button-ghost button-plain" href="../index.html#video-tour">
+                        <span aria-hidden="true">&#9654;</span> Watch the video tour
+                    </a>
+                </div>
+            </div>
 
-      <section aria-labelledby="how-heading">
-        <h2 id="how-heading">How LocalMarket Works</h2>
-        <ol>
-          <li>Browse or search for local products and services.</li>
-          <li>Review each listing's price, description, seller, and location.</li>
-          <li>Contact the seller to arrange your purchase or service.</li>
-        </ol>
-        <p><a href="browse.html">Explore local listings</a></p>
-      </section>
+            <figure class="media-figure">
+                <img src="../assets/images/community-market.jpg"
+                    alt="Neighbours choosing fresh vegetables together at a busy community market stall"
+                    width="1200" height="800">
+                <figcaption>Neighbours buying and selling together at a local market.</figcaption>
+            </figure>
+        </section>
+
+        <section aria-labelledby="how-heading">
+            <h2 id="how-heading">How LocalMarket Works</h2>
+
+            <ol class="steps">
+                <li>
+                    <strong>Browse</strong>
+                    <span>Browse or search for local products and services.</span>
+                </li>
+                <li>
+                    <strong>Choose</strong>
+                    <span>Review each listing's price, description, seller, and location.</span>
+                </li>
+                <li>
+                    <strong>Connect</strong>
+                    <span>Contact the seller to arrange your purchase or service.</span>
+                </li>
+            </ol>
+        </section>
+
+        <section aria-labelledby="find-heading">
+            <h2 id="find-heading">One marketplace, many local skills</h2>
+            <p>From weekly groceries to a trusted tutor or a quick repair, LocalMarket brings everyday local goods
+                and services into one friendly place.</p>
+
+            <ul class="chip-list">
+                <li><a href="browse.html?category=food">Food &amp; Groceries</a></li>
+                <li><a href="browse.html?category=clothing">Clothing</a></li>
+                <li><a href="browse.html?category=electronics">Electronics</a></li>
+                <li><a href="browse.html?category=home">Home &amp; Garden</a></li>
+                <li><a href="browse.html?category=handmade">Handmade Crafts</a></li>
+                <li><a href="browse.html?category=cleaning">Cleaning</a></li>
+                <li><a href="browse.html?category=repairs">Repairs</a></li>
+                <li><a href="browse.html?category=tutoring">Tutoring</a></li>
+                <li><a href="browse.html?category=beauty">Beauty &amp; Wellness</a></li>
+                <li><a href="browse.html?category=delivery">Delivery</a></li>
+            </ul>
+        </section>
     </main>
 
     <footer>
-      <p>&copy; 2026 LocalMarket. All rights reserved.</p>
-      <nav aria-label="Footer navigation">
-        <a href="../index.html">Home</a>
-        <a href="contact-us.html">Contact Us</a>
-      </nav>
+        <p>&copy; 2026 LocalMarket. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="../index.html">Home</a> |
+            <a href="contact-us.html">Contact Us</a>
+        </nav>
+        <p>Connecting our community through local buying and selling.</p>
     </footer>
-  </body>
+</body>
 </html>

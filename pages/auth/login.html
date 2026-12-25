@@ -4,35 +4,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login| Local Market</title>
+    <meta name="description" content="Sign in to your LocalMarket account.">
+    <title>Login | LocalMarket</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/topography.css">
+    <link rel="stylesheet" href="../../css/header.css">
+    <link rel="stylesheet" href="../../css/navigation.css">
+    <link rel="stylesheet" href="../../css/forms.css">
+    <link rel="stylesheet" href="../../css/pages.css">
+    <link rel="stylesheet" href="../../css/login.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
 </head>
 
-<body>
-    <nav>
+<body class="auth-page login-page">
+    <nav aria-label="Back link">
         <a href="../../index.html">Back to home</a>
     </nav>
+
     <header>
-        <h1>LocalMarket</h1>
+        <h1><a href="../../index.html">LocalMarket</a></h1>
     </header>
+
     <main>
         <section>
             <h2>Welcome Back</h2>
             <p>Don't have an account? <a href="registration.html">Sign Up</a></p>
         </section>
+
         <section>
             <form action="../../index.html">
-                <div>
-                    <label for="email">Email Address</label><br>
+                <div class="field">
+                    <label for="email">Email Address</label>
                     <input type="email" value="" id="email" name="email" placeholder="example@gmail.com"
-                        autocomplete="email" required /><br>
+                        autocomplete="email" required>
                 </div>
-                <div>
-                    <label for="password">Password</label><br>
-                    <input type="password" value="" id="password" name="password" placeholder="••••••••" required /><br>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input type="password" value="" id="password" name="password" placeholder="••••••••" required>
                 </div>
-                <div><br>
-                    <button type="Submit">Sign In</button>
-                </div>
+                <button type="submit">Sign In</button>
             </form>
         </section>
     </main>

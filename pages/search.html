@@ -5,17 +5,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Search for products on LocalMarket">
-    <title>LocalMarket - Search Products</title>
+    <title>Search Products | LocalMarket</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/topography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/forms.css">
+    <link rel="stylesheet" href="../css/pages.css">
     <link rel="stylesheet" href="../css/search.css">
+    <link rel="stylesheet" href="../css/responsive.css">
 </head>
 
-<body>
+<body class="search-page">
 
     <header>
-        <h1>LocalMarket</h1>
-        <nav>
-            <a href="../index.html">Home</a> |
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="browse.html">Browse Listings</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="search.html" aria-current="page">Search</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
             <a href="customer-profile.html">My Profile</a>
+            <a href="auth/login.html">Login</a>
+            <a href="auth/registration.html">Register</a>
         </nav>
     </header>
 
@@ -24,32 +43,42 @@
         <p>Search for products available in your local community.</p>
 
         <form action="#" method="get">
+            <div class="field-grid">
+                <p class="field field-full">
+                    <label for="search">Search Products</label>
+                    <input type="search" id="search" name="search" placeholder="Enter product name">
+                </p>
 
-            <label for="search">Search Products:</label><br>
-            <input type="search" id="search" name="search"
-                   placeholder="Enter product name">
-            <br><br>
+                <p class="field field-full">
+                    <label for="category">Choose Category</label>
+                    <select id="category" name="category">
+                        <option value="">All Categories</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="food">Food</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="furniture">Furniture</option>
+                        <option value="handmade">Handmade Products</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+            </div>
 
-            <label for="category">Choose Category:</label><br>
-            <select id="category" name="category">
-                <option value="">All Categories</option>
-                <option value="clothing">Clothing</option>
-                <option value="food">Food</option>
-                <option value="electronics">Electronics</option>
-                <option value="furniture">Furniture</option>
-                <option value="handmade">Handmade Products</option>
-                <option value="other">Other</option>
-            </select>
-            <br><br>
-
-            <button type="submit">Search Products</button>
-            <button type="reset">Clear</button>
-
+            <div class="form-actions">
+                <button type="submit">Search Products</button>
+                <button type="reset">Clear</button>
+            </div>
         </form>
     </main>
 
     <footer>
         <p>&copy; 2026 LocalMarket. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="../index.html">Home</a> |
+            <a href="browse.html">Browse Listings</a> |
+            <a href="about-us.html">About Us</a> |
+            <a href="contact-us.html">Contact Us</a>
+        </nav>
+        <p>Connecting our community through local buying and selling.</p>
     </footer>
 
 </body>

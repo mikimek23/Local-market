@@ -9,285 +9,230 @@
         content="Manage your LocalMarket customer account, orders, favorites and delivery information.">
 
     <title>My Profile | LocalMarket</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/topography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/forms.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/tables.css">
+    <link rel="stylesheet" href="../css/responsive.css">
 </head>
 
-<body>
+<body class="page profile-page">
 
     <header>
-        <h1>LocalMarket</h1>
-        <p>Connecting Local Sellers with Local Customers</p>
-
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
         <nav aria-label="Main navigation">
-            <a href="../index.html">Home</a> |
-            <a href="browse.html">Products</a> |
-            <a href="customer-profile.html" aria-current="page">My Profile</a>
+            <a href="../index.html">Home</a>
+            <a href="browse.html">Browse Listings</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="search.html">Search</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="auth/login.html" aria-current="page">Login</a>
+            <a href="auth/registration.html">Register</a>
         </nav>
-
-        <hr>
+        <p>Connecting local sellers with local customers.</p>
     </header>
 
     <main>
-        <section>
+        <section class="account-banner">
             <h2>My Account</h2>
-
             <p>Welcome back! Manage your account and keep track of your shopping activities.</p>
         </section>
 
         <section aria-labelledby="profile-heading">
+            <div class="profile-head">
+                <img src="../assets/images/avatar.svg"
+                    alt="Customer profile picture"
+                    width="112"
+                    height="112">
 
-            <h3 id="profile-heading">Personal Information</h3>
+                <div>
+                    <h2 id="profile-heading">Personal Information</h2>
 
-            <img src="../assets/images/profile.svg"
-                alt="Customer profile picture"
-                width="120"
-                height="120">
+                    <ul class="profile-facts">
+                        <li><span>Full Name</span>Customer Name</li>
+                        <li><span>Email</span>customer@example.com</li>
+                        <li><span>Phone</span>+251 9XX XXX XXX</li>
+                        <li><span>Account Type</span>Customer</li>
+                        <li><span>Member Since</span>2026</li>
+                    </ul>
 
-            <p><strong>Full Name:</strong> Customer Name</p>
-
-            <p><strong>Email:</strong> customer@example.com</p>
-
-            <p><strong>Phone:</strong> +251 9XX XXX XXX</p>
-
-            <p><strong>Account Type:</strong> Customer</p>
-
-            <p><strong>Member Since:</strong> 2026</p>
-
-            <a href="#edit-profile">Edit Profile Information</a>
-
+                    <a class="pill-link" href="#edit-profile">Edit Profile Information</a>
+                </div>
+            </div>
         </section>
-
-        <hr>
 
         <section id="edit-profile">
-
             <h3>Edit Personal Information</h3>
 
-            <form>
-
+            <form action="#" method="post">
                 <fieldset>
-
                     <legend>Update Your Details</legend>
 
-                    <p>
-                        <label for="name">Full Name:</label><br>
-                        <input type="text"
-                            id="name"
-                            name="name"
-                            placeholder="Enter your full name"
-                            autocomplete="name"
-                            required>
-                    </p>
+                    <div class="field-grid">
+                        <p class="field">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name"
+                                placeholder="Enter your full name" autocomplete="name" required>
+                        </p>
 
-                    <p>
-                        <label for="email">Email Address:</label><br>
-                        <input type="email"
-                            id="email"
-                            name="email"
-                            placeholder="Enter your email"
-                            autocomplete="email"
-                            required>
-                    </p>
+                        <p class="field">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email"
+                                placeholder="Enter your email" autocomplete="email" required>
+                        </p>
 
-                    <p>
-                        <label for="phone">Phone Number:</label><br>
-                        <input type="tel"
-                            id="phone"
-                            name="phone"
-                            placeholder="+251 9XX XXX XXX"
-                            autocomplete="tel"
-                            required>
-                    </p>
+                        <p class="field">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone"
+                                placeholder="+251 9XX XXX XXX" autocomplete="tel" required>
+                        </p>
 
-                    <p>
-                        <label for="photo">Profile Picture:</label><br>
-                        <input type="file"
-                            id="photo"
-                            name="photo"
-                            accept="image/*">
-                    </p>
+                        <p class="field">
+                            <label for="photo">Profile Picture</label>
+                            <input type="file" id="photo" name="photo" accept="image/*">
+                        </p>
+                    </div>
 
-                    <button type="submit">Save Changes</button>
-
-                    <button type="reset">Clear Form</button>
-
+                    <div class="form-actions">
+                        <button type="submit">Save Changes</button>
+                        <button type="reset">Clear Form</button>
+                    </div>
                 </fieldset>
-
             </form>
-
         </section>
 
-        <hr>
-
-        <section id = "delivery-address">
-
+        <section id="delivery-address">
             <h3>Delivery Address</h3>
 
             <p>Manage the address where you want your orders delivered.</p>
 
-            <form>
-
+            <form action="#" method="post">
                 <fieldset>
-
                     <legend>Address Information</legend>
-                    <p>
-                        <label for="address">Street Address:</label><br>
-                        <textarea id="address"
-                            name="address"
-                            rows="3"
-                            cols="35"
-                            placeholder="Enter your street address"
-                            required></textarea>
-                    </p>
 
-                    <p>
-                        <label for="city">City:</label><br>
-                        <input type="text"
-                            id="city"
-                            name="city"
-                            value="Addis Ababa"
-                            required>
-                    </p>
+                    <div class="field-grid">
+                        <p class="field field-full">
+                            <label for="address">Street Address</label>
+                            <textarea id="address" name="address" rows="3" cols="35"
+                                placeholder="Enter your street address" required></textarea>
+                        </p>
 
-                    <p>
-                        <label for="region">Region:</label><br>
-                        <input type="text"
-                            id="region"
-                            name="region"
-                            placeholder="Enter your region">
-                    </p>
+                        <p class="field">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city" value="Addis Ababa" required>
+                        </p>
 
-                    <p>
-                        <label for="delivery-phone">Delivery Contact:</label><br>
-                        <input type="tel"
-                            id="delivery-phone"
-                            name="delivery-phone"
-                            placeholder="Enter contact number">
-                    </p>
+                        <p class="field">
+                            <label for="region">Region</label>
+                            <input type="text" id="region" name="region" placeholder="Enter your region">
+                        </p>
 
-                    <button type="submit">Save Address</button>
+                        <p class="field field-full">
+                            <label for="delivery-phone">Delivery Contact</label>
+                            <input type="tel" id="delivery-phone" name="delivery-phone"
+                                placeholder="Enter contact number">
+                        </p>
+                    </div>
 
+                    <div class="form-actions">
+                        <button type="submit">Save Address</button>
+                    </div>
                 </fieldset>
-
             </form>
-
         </section>
 
-        <hr>
-
-        <section>
-
+        <section id="orders">
             <h3>My Orders</h3>
 
             <p>View your recent purchases and order status.</p>
 
-            <table border="1" cellpadding="8">
+            <div class="table-card">
+                <table class="data-table orders-table">
+                    <caption>Recent Order History <span>Last 30 days</span></caption>
 
-                <caption>Recent Order History</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Order ID</th>
+                            <th scope="col">Order Date</th>
+                            <th scope="col">Product</th>
+                            <th scope="col">Total</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Order ID</th>
-                        <th scope="col">Order Date</th>
-                        <th scope="col">Product</th>
-                        <th scope="col">Total</th>
-                        <th scope="col">Status</th>
-                    </tr>
-                </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Order ID">LM-1042</td>
+                            <td data-label="Order Date">12 Dec 2026</td>
+                            <td data-label="Product" class="cell-strong">Fresh Local Honey &times; 1</td>
+                            <td data-label="Total" class="cell-price">250 ETB</td>
+                            <td data-label="Status"><span class="status status-live">Delivered</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Order ID">LM-1038</td>
+                            <td data-label="Order Date">08 Dec 2026</td>
+                            <td data-label="Product" class="cell-strong">Home Cleaning, one visit</td>
+                            <td data-label="Total" class="cell-price">500 ETB</td>
+                            <td data-label="Status"><span class="status status-live">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Order ID">LM-1031</td>
+                            <td data-label="Order Date">02 Dec 2026</td>
+                            <td data-label="Product" class="cell-strong">Handmade Scarf</td>
+                            <td data-label="Total" class="cell-price">300 ETB</td>
+                            <td data-label="Status"><span class="status status-warn">Processing</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
-                <tbody>
-
-                    <tr>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                    </tr>
-
-                    <tr>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                    </tr>
-
-                </tbody>
-
-            </table>
-
-            <p>
-                <a href="#orders">View All Orders</a>
-            </p>
-
+            <p><a class="text-link" href="#orders">View All Orders</a></p>
         </section>
 
-        <hr>
-
         <section>
-
             <h3>My Favorite Products</h3>
 
-            <p>
-                Keep track of products you love and want to purchase later.
-            </p>
+            <p>Keep track of products you love and want to purchase later.</p>
 
             <article>
-
                 <h4>Saved Products</h4>
-
                 <p>Your favorite products will appear here.</p>
-
-                <a href="browse.html">Explore Products</a>
-
+                <a class="button button-primary" href="browse.html">Explore Products</a>
             </article>
-
         </section>
-
-        <hr>
 
         <section>
-
             <h3>Account Settings</h3>
 
-            <ul>
-
-                <li>
-                    <a href="#edit-profile">Update Personal Information</a>
-                </li>
-
-                <li>
-                    <a href="#edit-profile">Change Contact Details</a>
-                </li>
-
-                <li>
-                    <a href="#delivery-address">Manage Delivery Address</a>
-                </li>
-
-                <li>
-                    <a href="../index.html">Logout</a>
-                </li>
-
+            <ul class="settings-list">
+                <li><a href="#edit-profile">Update Personal Information</a></li>
+                <li><a href="#edit-profile">Change Contact Details</a></li>
+                <li><a href="#delivery-address">Manage Delivery Address</a></li>
+                <li><a href="../index.html">Logout</a></li>
             </ul>
-
         </section>
-
     </main>
 
-
     <footer>
-
-        <hr>
-
         <p>&copy; 2026 LocalMarket. All Rights Reserved.</p>
         <p>Connecting Local Sellers with Local Customers.</p>
 
         <nav aria-label="Footer navigation">
             <a href="../index.html">Home</a> |
             <a href="browse.html">Products</a> |
-            <a href="favorites.html">Favorites</a>
+            <a href="favorites.html">Favorites</a> |
+            <a href="about-us.html">About Us</a> |
+            <a href="contact-us.html">Contact Us</a>
         </nav>
-
     </footer>
 
 </body>

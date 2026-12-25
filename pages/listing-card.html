@@ -5,46 +5,89 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="LocalMarket product and service listings">
     <title>LocalMarket - Listings</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/topography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
 </head>
-<body>
+<body class="page">
+    <header>
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="browse.html" aria-current="page">Browse Listings</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="search.html">Search</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="auth/login.html">Login</a>
+            <a href="auth/registration.html">Register</a>
+        </nav>
+    </header>
+
     <main>
         <h1>LocalMarket Listings</h1>
+        <p class="lead">A closer look at how products and services appear on LocalMarket.</p>
 
-        <section aria-labelledby="listings-heading">
+        <section class="listing-grid" aria-labelledby="listings-heading">
             <h2 id="listings-heading">Available Products and Services</h2>
 
-            <article>
-                <h3>Used Bicycle</h3>
-
-                <img
-                    src="../assets/images/placeholder.png"
-                    alt="Used bicycle in good condition"
-                    width="300"
-                >
-
-                <p>Price: $75</p>
-                <p>Category: Vehicles</p>
-                <p>Seller: LocalMarket User</p>
-                <p>Location: Addis Ababa</p>
-                <p>A used bicycle in good condition, suitable for everyday travel.</p>
-
-                <a href="listing-details.html">View listing details</a>
+            <article class="listing-card">
+                <figure class="card-media">
+                    <img src="../assets/images/listing-bicycle.jpg"
+                        alt="A blue vintage bicycle with a wicker basket leaning against a red brick wall"
+                        width="900" height="675">
+                    <span class="tag tag-clay">Vehicles</span>
+                </figure>
+                <div class="card-body">
+                    <h3>Used Bicycle</h3>
+                    <p class="card-price">$75</p>
+                    <p class="card-meta"><span>Seller: LocalMarket User</span><span>Addis Ababa</span></p>
+                    <p class="card-text">A used bicycle in good condition, suitable for everyday travel.</p>
+                    <div class="card-footer">
+                        <span class="status status-live">Available</span>
+                        <a class="card-link" href="listing-details.html">View listing details</a>
+                    </div>
+                </div>
             </article>
 
-            <article>
-                <h3>Home Cleaning Service</h3>
-
-                <img src="../assets/images/placeholder.png" alt="local-market placeholder">
-
-                <p>Price: $20 per session</p>
-                <p>Category: Services</p>
-                <p>Seller: LocalMarket Services</p>
-                <p>Location: Addis Ababa</p>
-                <p>Home cleaning service for apartments and houses.</p>
-
-                <a href="listing-details.html">View listing details</a>
+            <article class="listing-card">
+                <figure class="card-media">
+                    <img src="../assets/images/cleaning.png"
+                        alt="A red bucket of cleaning supplies, gloves and a mop in a tidy living room"
+                        width="900" height="675">
+                    <span class="tag">Services</span>
+                </figure>
+                <div class="card-body">
+                    <h3>Home Cleaning Service</h3>
+                    <p class="card-price">$20 <small>/ session</small></p>
+                    <p class="card-meta"><span>Seller: LocalMarket Services</span><span>Addis Ababa</span></p>
+                    <p class="card-text">Home cleaning service for apartments and houses.</p>
+                    <div class="card-footer">
+                        <span class="status status-live">Available</span>
+                        <a class="card-link" href="listing-details.html">View listing details</a>
+                    </div>
+                </div>
             </article>
         </section>
     </main>
+
+    <footer>
+        <p>&copy; 2026 LocalMarket. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="../index.html">Home</a> |
+            <a href="about-us.html">About Us</a> |
+            <a href="contact-us.html">Contact Us</a>
+        </nav>
+        <p>Connecting local sellers with local customers.</p>
+    </footer>
 </body>
 </html>

@@ -6,37 +6,77 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="LocalMarket connects customers with local sellers offering products and services.">
-    <link rel="stylesheet" href="css/index.css">
-    <title>LocalMarket - Your Local Marketplace</title>
+    <title>LocalMarket | Your neighbourhood marketplace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/topography.css">
+    <link rel="stylesheet" href="css/images.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/homepageintro.css">
     <link rel="stylesheet" href="css/category.css">
+    <link rel="stylesheet" href="css/featured-recent.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/tables.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 
-<body>
+<body class="home">
     <header class="site-header">
-        <a class="brand" href="index.html">LocalMarket</a>
+        <a class="brand" href="index.html">
+            <img src="assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
         <nav aria-label="Main navigation">
-            <img src="assets/images/logo.png" alt="logo" width="50" height="50">
             <a href="index.html" aria-current="page">Home</a>
             <a href="pages/browse.html">Browse Listings</a>
             <a href="pages/favorites.html">Favorites</a>
             <a href="pages/search.html">Search</a>
             <a href="pages/about-us.html">About Us</a>
             <a href="pages/contact-us.html">Contact Us</a>
+            <a href="pages/customer-profile.html">My Profile</a>
             <a href="pages/auth/login.html">Login</a>
             <a href="pages/auth/registration.html">Register</a>
         </nav>
     </header>
 
     <main>
-        <section class="hero">
-            <aside><img src="assets/images/market.png" alt="logo"></aside>
-            <h1>Welcome to LocalMarket</h1>
-            <p>Discover products and services from sellers in your community.</p>
-            <a class="button" href="pages/browse.html">Explore Listings</a>
+        <!-- Hero -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-copy">
+                <h1 id="hero-heading">Welcome to <em>LocalMarket</em></h1>
+                <p class="hero-lead">Discover fresh food, handmade crafts, clothing, repairs, tutoring and more
+                    from trusted sellers right in your community.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="pages/browse.html">Explore listings</a>
+                    <a class="button button-ghost button-plain" href="#video-tour">
+                        <span aria-hidden="true">&#9654;</span> Watch the tour
+                    </a>
+                </div>
+                <ul class="hero-stats">
+                    <li><strong>10</strong><span>Categories</span></li>
+                    <li><strong>1</strong><span>Community</span></li>
+                    <li><strong>100%</strong><span>Local sellers</span></li>
+                </ul>
+            </div>
+            <figure class="hero-media">
+                <img src="assets/images/hero-market.jpg"
+                    alt="Shoppers in white Ethiopian shawls at a busy open-air market in Debarq, with stalls, umbrellas and a loaded donkey"
+                    width="1280" height="878">
+                <figcaption class="hero-badge">
+                    <span class="hero-badge-icon" aria-hidden="true">&#129490;</span>
+                    <span class="hero-badge-text">
+                        <strong>Fresh from local stalls</strong>
+                        <small>Food, crafts, repairs &amp; more</small>
+                    </span>
+                </figcaption>
+            </figure>
         </section>
 
-        <section id="categories">
-            <h2>Browse by Category</h2>
+        <!-- Categories -->
+        <section id="categories" aria-labelledby="categories-heading">
+            <h2 id="categories-heading">Browse by Category</h2>
+            <p>Ten local categories, one friendly place to find them.</p>
             <ul class="category-list">
                 <li><a href="pages/browse.html?category=food">Food &amp; Groceries</a></li>
                 <li><a href="pages/browse.html?category=clothing">Clothing</a></li>
@@ -51,16 +91,163 @@
             </ul>
         </section>
 
-        <section id="about">
-            <h2>Why LocalMarket?</h2>
-            <p>LocalMarket makes it easy to find, compare, and buy from people in your own community while helping small
-                businesses reach more customers.</p>
-            <a href="pages/about-us.html">Learn more about LocalMarket</a>
-            <a href="pages/listing-form.html">List your products &amp; services</a>
+        <!-- Featured listings -->
+        <section id="featured" aria-labelledby="featured-heading">
+            <div class="section-head">
+                <div>
+                    <h2 id="featured-heading">Featured near you</h2>
+                    <p>Hand-picked products and services from local sellers in your community.</p>
+                </div>
+                <a class="text-link" href="pages/browse.html">View all listings</a>
+            </div>
+
+            <div class="featured-grid">
+                <article class="listing-card">
+                    <figure class="card-media">
+                        <img src="assets/images/listing-honey.jpg"
+                            alt="Two glass jars of golden local honey with a wooden honey dipper"
+                            width="900" height="675" loading="lazy">
+                        <span class="tag tag-honey">Food &amp; groceries</span>
+                    </figure>
+                    <div class="card-body">
+                        <h3>Fresh Local Honey</h3>
+                        <p class="card-price">250 ETB <small>/ 1 kg jar</small></p>
+                        <p class="card-meta"><span>Abebe's Farm</span><span>Addis Ababa</span></p>
+                        <p class="card-text">Pure natural honey, collected in small batches from local hives.</p>
+                        <div class="card-footer">
+                            <span class="status status-live">Available</span>
+                            <a class="card-link" href="pages/listing-details.html">View details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <figure class="card-media">
+                        <img src="assets/images/cleaning.png"
+                            alt="A red bucket of cleaning supplies, gloves and a mop in a tidy living room"
+                            width="900" height="675" loading="lazy">
+                        <span class="tag">Cleaning</span>
+                    </figure>
+                    <div class="card-body">
+                        <h3>Home Cleaning</h3>
+                        <p class="card-price">500 ETB <small>/ visit</small></p>
+                        <p class="card-meta"><span>CleanPro</span><span>Bole</span></p>
+                        <p class="card-text">Full house cleaning by trained staff, with supplies included.</p>
+                        <div class="card-footer">
+                            <span class="status status-live">Available</span>
+                            <a class="card-link" href="pages/listing-details.html">View details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="listing-card">
+                    <figure class="card-media">
+                        <img src="assets/images/listing-scarf.jpg"
+                            alt="Close-up of a hand-woven cotton scarf with red, blue and black striped patterns"
+                            width="900" height="675" loading="lazy">
+                        <span class="tag tag-clay">Handmade crafts</span>
+                    </figure>
+                    <div class="card-body">
+                        <h3>Handmade Scarf</h3>
+                        <p class="card-price">300 ETB</p>
+                        <p class="card-meta"><span>Selam Crafts</span><span>Piassa</span></p>
+                        <p class="card-text">Traditional cotton scarf, hand woven on a wooden loom.</p>
+                        <div class="card-footer">
+                            <span class="status status-out">Out of stock</span>
+                            <a class="card-link" href="pages/listing-details.html">View details</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section id="how-it-works">
-            <h2>How It Works</h2>
+        <!-- Weekly market snapshot table -->
+        <section id="market-snapshot" aria-labelledby="snapshot-heading">
+            <div class="section-head">
+                <div>
+                    <h2 id="snapshot-heading">This week at the market</h2>
+                    <p>A quick look at popular local items and what neighbours usually pay.</p>
+                </div>
+            </div>
+
+            <div class="table-card">
+                <table class="data-table snapshot-table">
+                    <caption>Popular items and typical prices <span>Sample data &middot; prices in ETB</span></caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Category</th>
+                            <th scope="col">Popular right now</th>
+                            <th scope="col">Typical price</th>
+                            <th scope="col">Sellers</th>
+                            <th scope="col">Availability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Category"><span class="tag tag-honey">Food &amp; groceries</span></td>
+                            <td data-label="Popular right now" class="cell-strong">Fresh local honey, 1 kg</td>
+                            <td data-label="Typical price" class="cell-price">250 ETB</td>
+                            <td data-label="Sellers">12</td>
+                            <td data-label="Availability"><span class="status status-live">In stock</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Category"><span class="tag">Handmade crafts</span></td>
+                            <td data-label="Popular right now" class="cell-strong">Hand-woven cotton scarf</td>
+                            <td data-label="Typical price" class="cell-price">300 ETB</td>
+                            <td data-label="Sellers">8</td>
+                            <td data-label="Availability"><span class="status status-warn">Low stock</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Category"><span class="tag">Cleaning</span></td>
+                            <td data-label="Popular right now" class="cell-strong">Home cleaning, per visit</td>
+                            <td data-label="Typical price" class="cell-price">500 ETB</td>
+                            <td data-label="Sellers">6</td>
+                            <td data-label="Availability"><span class="status status-live">Taking bookings</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Category"><span class="tag tag-clay">Tutoring</span></td>
+                            <td data-label="Popular right now" class="cell-strong">Maths tutoring, 1 hour</td>
+                            <td data-label="Typical price" class="cell-price">350 ETB</td>
+                            <td data-label="Sellers">9</td>
+                            <td data-label="Availability"><span class="status status-live">Taking bookings</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Category"><span class="tag">Home &amp; garden</span></td>
+                            <td data-label="Popular right now" class="cell-strong">Used bicycle, ready to ride</td>
+                            <td data-label="Typical price" class="cell-price">3,800 ETB</td>
+                            <td data-label="Sellers">4</td>
+                            <td data-label="Availability"><span class="status status-out">Selling fast</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="snapshot-note">Prices are sample values for this demo site. Check each listing for the final price.</p>
+        </section>
+
+        <!-- Why LocalMarket -->
+        <section id="about" aria-labelledby="about-heading">
+            <div class="about-grid">
+                <figure class="media-figure">
+                    <img src="assets/images/community-market.jpg"
+                        alt="Neighbours choosing fresh vegetables together at a busy community market stall"
+                        width="1200" height="800" loading="lazy">
+                    <figcaption>Neighbours buying and selling together at a local market.</figcaption>
+                </figure>
+                <div class="about-copy">
+                    <h2 id="about-heading">Good things happen when you shop local.</h2>
+                    <p>LocalMarket makes it easy to find, compare, and buy from people in your own community while
+                        helping small businesses reach more customers.</p>
+                    <div class="about-actions">
+                        <a class="button button-soft" href="pages/about-us.html">Learn more about LocalMarket</a>
+                        <a class="button button-primary" href="pages/listing-form.html">List your products &amp; services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section id="how-it-works" aria-labelledby="how-heading">
+            <h2 id="how-heading">How It Works</h2>
             <ol>
                 <li><strong>Browse:</strong> Search or explore products and services.</li>
                 <li><strong>Choose:</strong> Review the listing, seller, price, and location.</li>
@@ -68,11 +255,38 @@
             </ol>
         </section>
 
-        <section id="contact">
-            <h2>Contact Us</h2>
+        <!-- Video tour -->
+        <section id="video-tour" aria-labelledby="tour-heading">
+            <div class="tour-grid">
+                <div class="tour-copy">
+                    <h2 id="tour-heading">See how LocalMarket works</h2>
+                    <p>New here? Watch the short guided tour. It shows how to browse, filter, save favorites, list a
+                        product, and manage your account.</p>
+                    <ul class="tour-chapters">
+                        <li>Browse and filter listings</li>
+                        <li>Read the details and save favorites</li>
+                        <li>Create a listing as a seller</li>
+                        <li>Track orders in your profile</li>
+                    </ul>
+                </div>
+                <figure class="tour-media">
+                    <video controls preload="metadata" poster="assets/images/video-poster.jpg" width="1280" height="720">
+                        <source src="assets/video/website-guide.mp4" type="video/mp4">
+                        <track kind="captions" src="assets/video/website-guide.vtt" srclang="en" label="English captions">
+                        Your browser does not support the video tag.
+                        <a href="assets/video/website-guide.mp4">Download the video guide</a>.
+                    </video>
+                    <figcaption>Website guide &middot; 1 min 50 s &middot; with sound and English captions</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" aria-labelledby="contact-home-heading">
+            <h2 id="contact-home-heading">Contact Us</h2>
             <p>For questions about a listing, review the seller information on its details page.
                 Direct contact options are not available in this demo yet.</p>
-            <a href="pages/browse.html">Browse listings</a>
+            <a class="button button-primary" href="pages/browse.html">Browse listings</a>
             <p>A general support contact channel has not been configured.</p>
         </section>
     </main>
