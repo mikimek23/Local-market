@@ -1,41 +1,60 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Favorites - LocalMarket</title>
-  </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the local listings you have saved on LocalMarket.">
+    <title>Favorites | LocalMarket</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/topography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
 
-  <body>
+<body class="page">
     <header>
-      <div>
-        <img src="/assets/images/logo.png" alt="Local-Market Logo" width="50" height="50"/>
-        <a class="brand" href="../index.html" >LocalMarket</a>
-      </div>
-      <nav aria-label="Main navigation">
-        <a href="../index.html">Home</a>
-        <a href="about-us.html">About Us</a>
-        <a href="contact-us.html">Contact Us</a>
-      </nav>
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="browse.html">Browse Listings</a>
+            <a href="favorites.html" aria-current="page">Favorites</a>
+            <a href="search.html">Search</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="auth/login.html">Login</a>
+            <a href="auth/registration.html">Register</a>
+        </nav>
     </header>
 
     <main>
-      <section id="favorites">
-        <h1>My Favorites</h1>
+        <section id="favorites" aria-labelledby="favorites-heading">
+            <h1 id="favorites-heading">My Favorites</h1>
 
-        <p>Listings you have saved will appear here.</p>
-        <div id="favorites-container"></div>
-        <p id="favorites-empty">You have no saved listings yet.</p>
-      </section>
+            <p>Listings you have saved will appear here.</p>
+            <div id="favorites-container"></div>
+            <div id="favorites-empty">
+                <p>You have no saved listings yet.</p>
+                <p><a href="browse.html">Find something you love</a></p>
+            </div>
+        </section>
     </main>
 
     <footer>
-      <p>&copy; 2026 LocalMarket. All rights reserved.</p>
-      <nav aria-label="Footer navigation">
-        <a href="../index.html">Home</a>
-        <a href="about-us.html">About Us</a>
-        <a href="contact-us.html">Contact Us</a>
-      </nav>
+        <p>&copy; 2026 LocalMarket. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="../index.html">Home</a> |
+            <a href="about-us.html">About Us</a> |
+            <a href="contact-us.html">Contact Us</a>
+        </nav>
+        <p>Connecting our community through local buying and selling.</p>
     </footer>
-  </body>
+</body>
 </html>

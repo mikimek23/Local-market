@@ -3,24 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse local products and services on LocalMarket.">
     <title>Browse Listings | LocalMarket</title>
-    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/topography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/forms.css">
+    <link rel="stylesheet" href="../css/browse.css">
+    <link rel="stylesheet" href="../css/responsive.css">
 </head>
-<body>
+<body class="browse-page">
     <header>
-        <div>
-            <img src="../assets/images/logo.png" alt="logo" width="50" height="50">
-            <a href="../index.html">LocalMarket</a>
-        </div>
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="browse.html" aria-current="page">Browse Listings</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="search.html">Search</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="auth/login.html">Login</a>
+            <a href="auth/registration.html">Register</a>
+        </nav>
     </header>
 
     <main>
         <h1>Browse Listings</h1>
         <p>Explore products and services from local sellers.</p>
 
-        
-        <section id="filters">
-            <h2>Search &amp; Filter Listings</h2>
+        <section id="filters" aria-labelledby="filters-heading">
+            <h2 id="filters-heading">Search &amp; Filter Listings</h2>
 
             <form action="browse.html" method="get">
                 <fieldset>
@@ -60,6 +79,7 @@
                         <option value="service">Services</option>
                     </select>
                 </fieldset>
+
                 <fieldset>
                     <legend>Price Range (ETB)</legend>
 
@@ -96,58 +116,88 @@
                     </select>
                 </fieldset>
 
-                <button type="submit">Apply Filters</button>
-                <button type="reset">Clear Filters</button>
+                <div class="filter-actions">
+                    <button type="submit">Apply Filters</button>
+                    <button type="reset">Clear Filters</button>
+                </div>
             </form>
         </section>
-        <section id="listings">
-            <h2>All Listings</h2>
 
-            <article id="listing-1">
-                <img src="../assets/images/honey.png" alt="Fresh honey jar" width="300" height="300">
-                <h3>Fresh Local Honey</h3>
-                <p><strong>Type:</strong> Product | <strong>Category:</strong> Food &amp; Groceries</p>
-                <p><strong>Price:</strong> 250 ETB</p>
-                <p><strong>Seller:</strong> Abebe's Farm</p>
-                <p><strong>Location:</strong> Addis Ababa</p>
-                <p>Pure natural honey, 1 kg jar.</p>
-                <p><strong>Status:</strong> Available</p>
-                <a href="listing-details.html">View Details</a>
+        <section id="listings" aria-labelledby="listings-heading">
+            <h2 id="listings-heading">All Listings</h2>
+
+            <article id="listing-1" class="listing-card">
+                <figure class="card-media">
+                    <img src="../assets/images/listing-honey.jpg"
+                        alt="Two glass jars of golden local honey with a wooden honey dipper"
+                        width="900" height="675">
+                    <span class="tag tag-honey">Food &amp; groceries</span>
+                </figure>
+                <div class="card-body">
+                    <h3>Fresh Local Honey</h3>
+                    <p class="card-price">250 ETB</p>
+                    <p class="card-meta"><span>Product</span><span>Abebe's Farm</span><span>Addis Ababa</span></p>
+                    <p class="card-text">Pure natural honey, 1 kg jar.</p>
+                    <div class="card-footer">
+                        <span class="status status-live">Available</span>
+                        <a class="card-link" href="listing-details.html">View Details</a>
+                    </div>
+                </div>
             </article>
 
-            <article id="listing-2">
-                <img src="../assets/images/cleaning.png" alt="local cleaning service" width="300" height="300">
-                <h3>Home Cleaning</h3>
-                <p><strong>Type:</strong> Service | <strong>Category:</strong> Cleaning</p>
-                <p><strong>Fee:</strong> 500 ETB per visit</p>
-                <p><strong>Seller:</strong> CleanPro</p>
-                <p><strong>Location:</strong> Bole</p>
-                <p>Full house cleaning by trained staff.</p>
-                <p><strong>Status:</strong> Available</p>
-                <a href="listing-details.html">View Details</a>
+            <article id="listing-2" class="listing-card">
+                <figure class="card-media">
+                    <img src="../assets/images/cleaning.png"
+                        alt="A red bucket of cleaning supplies, gloves and a mop in a tidy living room"
+                        width="900" height="675">
+                    <span class="tag">Cleaning</span>
+                </figure>
+                <div class="card-body">
+                    <h3>Home Cleaning</h3>
+                    <p class="card-price">500 ETB <small>/ visit</small></p>
+                    <p class="card-meta"><span>Service</span><span>CleanPro</span><span>Bole</span></p>
+                    <p class="card-text">Full house cleaning by trained staff.</p>
+                    <div class="card-footer">
+                        <span class="status status-live">Available</span>
+                        <a class="card-link" href="listing-details.html">View Details</a>
+                    </div>
+                </div>
             </article>
 
-            <article id="listing-3">
-                <img src="../assets/images/handmake.png" alt="Handmade scarf" height="300" width="300">
-                <h3>Handmade Scarf</h3>
-                <p><strong>Type:</strong> Product | <strong>Category:</strong> Handmade Crafts</p>
-                <p><strong>Price:</strong> 300 ETB</p>
-                <p><strong>Seller:</strong> Selam Crafts</p>
-                <p><strong>Location:</strong> Piassa</p>
-                <p>Traditional cotton scarf, hand woven.</p>
-                <p><strong>Status:</strong> Out of stock</p>
-                <a href="listing-details.html">View Details</a>
+            <article id="listing-3" class="listing-card">
+                <figure class="card-media">
+                    <img src="../assets/images/listing-scarf.jpg"
+                        alt="Close-up of a hand-woven cotton scarf with red, blue and black striped patterns"
+                        width="900" height="675">
+                    <span class="tag tag-clay">Handmade crafts</span>
+                </figure>
+                <div class="card-body">
+                    <h3>Handmade Scarf</h3>
+                    <p class="card-price">300 ETB</p>
+                    <p class="card-meta"><span>Product</span><span>Selam Crafts</span><span>Piassa</span></p>
+                    <p class="card-text">Traditional cotton scarf, hand woven.</p>
+                    <div class="card-footer">
+                        <span class="status status-out">Out of stock</span>
+                        <a class="card-link" href="listing-details.html">View Details</a>
+                    </div>
+                </div>
             </article>
         </section>
 
         <!-- Shown when no listing matches -->
-        <section id="no-results">
+        <section id="no-results" hidden>
             <p>No listings found. Try changing or clearing your filters.</p>
         </section>
     </main>
 
     <footer>
-        <p><a href="../index.html">Back to Home</a></p>
+        <p>&copy; 2026 LocalMarket. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="../index.html">Back to Home</a> |
+            <a href="about-us.html">About Us</a> |
+            <a href="contact-us.html">Contact Us</a>
+        </nav>
+        <p>Connecting our community through local buying and selling.</p>
     </footer>
 </body>
 </html>

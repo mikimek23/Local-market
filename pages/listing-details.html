@@ -4,49 +4,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View listing details on LocalMarket.">
     <title>Listing Details - LocalMarket</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/topography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
 </head>
 
-<body>
+<body class="page">
     <header class="site-header">
-        <div>
-            <img src="../assets/images/logo.png" alt="Local-Market Logo" width="50" height="50">
-            <a href="../index.html">LocalMarket</a>
-        </div>
+        <a class="brand" href="../index.html">
+            <img src="../assets/images/logo.png" alt="" width="46" height="46">
+            <span>LocalMarket</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="browse.html">Browse Listings</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="search.html">Search</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="auth/login.html">Login</a>
+            <a href="auth/registration.html">Register</a>
+        </nav>
     </header>
 
     <main>
-
         <p><a href="browse.html">&larr; Back to listings</a></p>
 
         <article id="listing-details">
-            <img id="listing-image" src="../assets/images/placeholder.png" alt="Listing image" width="400">
-            <h1 id="listing-title">this is a placeholder</h1>
+            <img id="listing-image" src="../assets/images/listing-honey.jpg"
+                alt="Two glass jars of golden local honey with a wooden honey dipper"
+                width="900" height="675">
+            <h1 id="listing-title">Fresh Local Honey</h1>
             <p>
                 <span id="listing-type">Product</span>
                 <span id="listing-status">Available</span>
             </p>
 
-            <p id="listing-price">0 Birr</p>
+            <p id="listing-price">250 ETB</p>
 
             <h2>Description</h2>
-            <p id="listing-description">Full description of the product or service appears here.</p>
+            <p id="listing-description">Pure natural honey, collected in small batches from local hives and sold in a
+                1 kg glass jar.</p>
 
             <h2>Details</h2>
             <ul>
-                <li>Category: <span id="listing-category">Category</span></li>
-                <li>Seller: <span id="listing-seller">Seller name</span></li>
-                <li>Location: <span id="listing-location">City</span></li>
+                <li>Category: <span id="listing-category">Food &amp; Groceries</span></li>
+                <li>Seller: <span id="listing-seller">Abebe's Farm</span></li>
+                <li>Location: <span id="listing-location">Addis Ababa</span></li>
             </ul>
 
             <p>
                 <button type="button" id="favorite-button">Save to favorites</button>
                 <button type="button" id="contact-seller">Contact Seller</button>
             </p>
-
         </article>
-
     </main>
+
+    <footer>
+        <p>&copy; 2026 LocalMarket. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="../index.html">Home</a> |
+            <a href="about-us.html">About Us</a> |
+            <a href="contact-us.html">Contact Us</a>
+        </nav>
+        <p>Connecting local sellers with local customers.</p>
+    </footer>
 </body>
 
 </html>
