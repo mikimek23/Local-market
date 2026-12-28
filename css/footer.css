@@ -1,0 +1,52 @@
+footer {
+    position: relative;
+    margin-top: auto;
+    padding: 46px var(--gutter) 40px;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #d6e5dc;
+    text-align: center;
+    background:
+        radial-gradient(560px 240px at 88% 0%, rgba(224, 161, 59, 0.22), transparent 65%),
+        radial-gradient(420px 220px at 8% 100%, rgba(196, 96, 63, 0.20), transparent 60%),
+        linear-gradient(140deg, var(--green-950) 0%, var(--green-900) 55%, #15513e 100%);
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--honey-500), var(--clay-500), var(--green-600));
+    opacity: 0.9;
+    pointer-events: none;
+}
+
+footer hr {
+    display: none;
+}
+
+footer p {
+    margin: 4px 0;
+    color: inherit;
+}
+
+footer p:first-of-type {
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #fffdf8;
+}
+
+footer p:last-of-type {
+    font-size: 0.86rem;
+    color: rgba(214, 229, 220, 0.72);
+}
+
+@media (max-width: 640px) {
+    footer {
+        padding: 36px var(--gutter) 32px;
+    }
+}
