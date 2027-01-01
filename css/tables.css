@@ -1,0 +1,205 @@
+.table-card {
+    position: relative;
+    padding: clamp(16px, 2.6vw, 30px);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.data-table {
+    --table-cols: 1.2fr 1.7fr 1fr 0.8fr 1fr;
+
+    display: block;
+    width: 100%;
+    margin: 0;
+    font-size: 0.92rem;
+    border: 0;
+    border-collapse: collapse;
+}
+
+.data-table caption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding: 0 0 16px;
+    font-family: inherit;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-align: left;
+    text-transform: uppercase;
+    color: var(--clay-600);
+}
+
+.data-table caption span {
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--muted);
+}
+
+.data-table thead,
+.data-table tbody {
+    display: block;
+}
+
+.data-table tr {
+    display: grid;
+    grid-template-columns: var(--table-cols);
+    align-items: center;
+    gap: 0 8px;
+    padding: 0 6px;
+}
+
+.data-table th,
+.data-table td {
+    display: block;
+    min-width: 0;
+    padding: 13px 12px;
+    text-align: left;
+}
+
+.data-table thead tr {
+    color: #ffffff;
+    background: linear-gradient(120deg, var(--green-900), var(--green-700));
+    border-radius: 14px;
+}
+
+.data-table th {
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: transparent;
+    border: 0;
+}
+
+.data-table tbody {
+    margin-top: 6px;
+}
+
+.data-table tbody tr {
+    border-bottom: 1px solid var(--line);
+    transition: background-color var(--speed) ease;
+}
+
+.data-table tbody tr:last-child {
+    border-bottom: 0;
+}
+
+.data-table tbody tr:hover {
+    background: var(--cream-50);
+}
+
+.data-table td {
+    color: var(--text);
+    vertical-align: middle;
+}
+
+.data-table td:first-child {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.data-table .cell-strong {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.data-table .cell-price {
+    font-weight: 700;
+    color: var(--green-800);
+    white-space: nowrap;
+}
+
+.snapshot-table {
+    --table-cols: 1.15fr 1.65fr 1fr 0.75fr 0.95fr;
+}
+
+.orders-table {
+    --table-cols: 0.9fr 1fr 1.7fr 0.8fr 1fr;
+}
+
+@media (max-width: 750px) {
+    .table-card {
+        padding: 16px;
+    }
+
+    .data-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        white-space: nowrap;
+        clip: rect(0 0 0 0);
+        border: 0;
+    }
+
+    .data-table tbody {
+        display: grid;
+        gap: 14px;
+        margin-top: 0;
+    }
+
+    .data-table tbody tr {
+        --table-cols: 1fr;
+
+        gap: 0;
+        padding: 8px 14px;
+        background: var(--cream-50);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        box-shadow: var(--shadow-sm);
+    }
+
+    .data-table tbody tr:hover {
+        background: var(--cream-50);
+    }
+
+    .data-table td {
+        display: grid;
+        grid-template-columns: 8.6rem minmax(0, 1fr);
+        gap: 10px;
+        align-items: start;
+        padding: 10px 2px;
+        border-bottom: 1px dashed var(--line-strong);
+    }
+
+    .data-table td:last-child {
+        border-bottom: 0;
+    }
+
+    .data-table td::before {
+        content: attr(data-label);
+        padding-top: 3px;
+        font-size: 0.68rem;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        line-height: 1.4;
+        text-transform: uppercase;
+        color: var(--muted);
+    }
+
+    .data-table td:first-child {
+        font-weight: 600;
+    }
+
+    .data-table td > .tag,
+    .data-table td > .status {
+        justify-self: start;
+    }
+}
+
+@media (max-width: 420px) {
+    .data-table td {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+}
